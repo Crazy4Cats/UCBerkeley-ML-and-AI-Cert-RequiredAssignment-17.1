@@ -1,3 +1,24 @@
+# UC Berkeley - Professional Certificate in Machine Learning and Artificial Intelligence
+## Required assignment 11.1: What Drives the Price of a Car?
+Student: Claudia Jardon
+
+---
+## Overview
+Leveraging banking marketing campaign and demographics data, our goal is to minimize outreaches to non-receptive customers while targeting customers likely to subscribe to additional deposits products.
+---
+## Business objective
+Isolate high-yield consumer segments for immediate sales marketing prioritization
+---
+## Technologies used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+---
+
 # Banking ads and marketing targeting
 
 ## Technical Summary
